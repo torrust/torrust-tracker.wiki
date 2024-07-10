@@ -7,7 +7,7 @@ Release process: https://github.com/torrust/torrust-tracker/blob/develop/docs/re
 ## Release Plan
 
 - Release Version: 3.0.0
-- Release Date: 30/08/2024
+- Release Date: 30/09/2024
 
 ### 1. Introduction
 
