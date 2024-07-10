@@ -1,3 +1,7 @@
+# Introduction
+
+Release process: https://github.com/torrust/torrust-tracker/blob/develop/docs/release_process.md
+
 # v3.0.0
 
 ## Release Plan
@@ -51,29 +55,33 @@ Example: 1.0.0-alpha < 1.0.0-alpha.1 < 1.0.0-alpha.beta < 1.0.0-beta < 1.0.0-bet
 - Perform code review and address any critical issues.
 
 ##### 4.3. Beta Release
+
 - Tag the release in the version control system.
-- Publish the beta release on the project’s repository.
-- Announce the beta release to the community and invite feedback.
+- Publish the beta release on crates.io.
+- Announce the beta release to the community and invite feedback (blog post).
 - Document any known issues and workarounds.
 
 ##### 4.4. Release Candidate
+
 - Incorporate feedback from the beta release.
 - Perform additional testing, including security testing.
 - Prepare release notes and update documentation.
-- Finalize any pending translations or localization tasks.
 
 #### 5. Final Release
 
 ##### 5.1. Packaging
-- Create distribution packages for different platforms (e.g., Windows, macOS, Linux).
-- Generate checksums and digital signatures for the packages.
+
+We are not currently distributing packages. We are only building docker images for the `x86_64-unknown-linux-musl` architecture.
+Images are generated automatically.
 
 ##### 5.2. Documentation
+
 - Ensure all new features are documented.
 - Update user manuals, installation guides, and FAQs.
 - Prepare a detailed changelog.
 
 ##### 5.3. Announcement
+
 - Prepare an official release announcement.
 - Post the announcement on the project’s website, mailing lists, forums, and social media.
 - Notify major open-source directories and repositories (e.g., GitHub, GitLab).
@@ -81,30 +89,32 @@ Example: 1.0.0-alpha < 1.0.0-alpha.1 < 1.0.0-alpha.beta < 1.0.0-beta < 1.0.0-bet
 #### 6. Post-Release Tasks
 
 ##### 6.1. Monitoring
+
 - Monitor issue trackers and forums for any post-release issues.
 - Provide timely responses and fixes for any critical bugs.
 
 ##### 6.2. Feedback Collection
+
 - Collect feedback from users and contributors.
 - Conduct a post-mortem meeting to discuss what went well and what could be improved in future releases.
 
 ##### 6.3. Planning Next Release
+
 - Review the backlog and prioritize features and fixes for the next release.
 - Update the roadmap and communicate it to the community.
 
 #### 7. Responsibilities
 
-| Role               | Name               | Responsibilities                      |
-|--------------------|--------------------|---------------------------------------|
-| Release Manager    | [Name]             | Oversee the release process           |
-| Lead Developer     | [Name]             | Ensure code quality and feature completion |
-| QA Lead            | [Name]             | Coordinate testing and bug fixing     |
-| Documentation Lead | [Name]             | Update documentation and user guides  |
-| Community Manager  | [Name]             | Handle announcements and community feedback |
+Release Manager:
+ - Oversee the release process
+ - Ensure code quality and feature completion
+ - Coordinate testing and bug-fixing
+ - Update documentation and user guides
+ - Handle announcements and community feedback
 
 #### 8. Communication Plan
 
-- Regular updates in the project’s communication channels (e.g., Slack, mailing list).
+- Regular updates in the project’s communication channels: GitHub Discussions, Blog.
 - Weekly status meetings with the release team.
 - Detailed release notes and user-friendly guides for end-users.
 
@@ -118,7 +128,7 @@ Example: 1.0.0-alpha < 1.0.0-alpha.1 < 1.0.0-alpha.beta < 1.0.0-beta < 1.0.0-bet
 
 #### 10. Conclusion
 
-This release plan aims to ensure a smooth and successful release of Torrust version 3.0.0. By following this plan, we hope to deliver a high-quality software update to our users and continue to build a strong and engaged community around our project.
+This release plan aims to ensure a smooth and successful release of Torrust version 3.0.0. By following this plan, we hope to deliver a high-quality software update to our users and continue to build a solid and engaged community around our project.
 
 
 
