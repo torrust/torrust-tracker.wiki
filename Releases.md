@@ -11,19 +11,19 @@ This document outlines the release plan for Torrust Tracker version 3.0.0. The r
 
 #### 2. Objectives
 
-- Good docker and container support.
 - Much more consistent codebase.
-- New [Torrust Website](https://torrust.com/).
-- Live demo.
-- Better documentation, including tutorials on: https://torrust.com/blog
-- Intensive testing with thousands of real torrents
-- Benchmarking
-
-Live demo URLs are:
-
-- Torrust Index: https://index.torrust-demo.com/
-- Torrust HTTP Tracker: https://tracker.torrust-demo.com/announce
-- Torrust UDP Tracker: udp://tracker.torrust-demo.com:6969/announce
+  - Overhaul configuration (migration to [Figment](https://docs.rs/figment/latest/figment/)).
+  - Overhaul HTTP web server framework (migration to [Axum](https://docs.rs/axum/latest/axum/)).
+- Good docker and container support.
+- Better documentation, including tutorials on https://torrust.com/blog.
+- Intensive testing with thousands of real torrents.
+- Benchmarking.
+- Improved performance.
+- New Torrust website: https://torrust.com.
+- Live demo URLs are:
+  - Torrust Index: https://index.torrust-demo.com
+  - Torrust HTTP Tracker: https://tracker.torrust-demo.com/announce
+  - Torrust UDP Tracker: udp://tracker.torrust-demo.com:6969/announce
 
 #### 3. Release Schedule
 
@@ -45,6 +45,7 @@ Example: 1.0.0-alpha < 1.0.0-alpha.1 < 1.0.0-alpha.beta < 1.0.0-beta < 1.0.0-bet
 - Ensure all new features are tested and documented.
 
 ##### 4.2. Code Freeze
+
 - Merge all feature branches into the main branch.
 - Conduct a full regression test to ensure no existing functionality is broken.
 - Perform code review and address any critical issues.
