@@ -11,11 +11,12 @@ Release process: https://github.com/torrust/torrust-tracker/blob/develop/docs/re
 
 ### 1. Introduction
 
-This document outlines the release plan for Torrust Tracker version 3.0.0. The release plan includes the grouped releases of the Tracker and Index. Our goal with this group-release is to bake a consistent stable base for the community to upgrade to.
+This document outlines the release plan for Torrust Tracker version 3.0.0. The release plan includes the grouped releases of the Tracker, Index and Index GUI. Our goal with this group-release is to bake a consistent stable base for the community to upgrade to.
 
 Grouped releases:
 
 - Torrust Index: https://github.com/torrust/torrust-index/wiki/Releases#v300
+- Torrust Index GUI: https://github.com/torrust/torrust-index-gui/wiki/Releases#v300
 
 #### 2. Objectives
 
