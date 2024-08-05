@@ -38,7 +38,7 @@ Grouped releases:
 
 | Milestone                    | Target Date     | Version        |
 |------------------------------|-----------------|----------------|
-| Feature Freeze               | 31/07/2024      | 3.0.0-alpha.12 |
+| Feature Freeze               | 15/08/2024      | 3.0.0-alpha.12 |
 | Code Freeze                  | 15/08/2024      |                |
 | Beta Release                 | 31/08/2024      | 3.0.0-beta     |
 | Release Candidate            | 15/09/2024      | 3.0.0-rc.1     |
